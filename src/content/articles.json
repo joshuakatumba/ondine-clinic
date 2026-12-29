@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "first-week-after-surgery",
+    "title": "What to expect in the first week after surgery",
+    "short": "What is normal, what helps, and when to call us.",
+    "body": [
+      {
+        "p": "Every operation is different, so follow the instructions you were given. This is what many patients notice."
+      },
+      {
+        "h2": "Days one to three"
+      },
+      {
+        "p": "Swelling and bruising grow before they get better. Take your pain medicine on time. Get up and walk a little every few hours unless you were told not to, because it helps prevent blood clots."
+      },
+      {
+        "h2": "Days four to seven"
+      },
+      {
+        "p": "You have more energy, and it is tempting to do too much. Keep your dressings dry, wear any support garment as told and leave lifting to others."
+      },
+      {
+        "h2": "When to call"
+      },
+      {
+        "p": "Call the clinic if you have a fever, pain that gets worse, bleeding that soaks a dressing, or redness that spreads. Call an ambulance if you have chest pain, trouble breathing or a swollen, painful calf."
+      }
+    ],
+    "image": "recovery",
+    "date": "27 December 2026"
+  },
+  {
+    "slug": "how-to-prepare-for-your-consultation",
+    "title": "How to prepare for your consultation",
+    "short": "What to bring, what to ask, and why you do not need to decide on the day.",
+    "body": [
+      {
+        "p": "A consultation is for finding out, not for agreeing to surgery. These few things make the time more useful."
+      },
+      {
+        "h2": "Bring your history"
+      },
+      {
+        "p": "List your medicines, including vitamins and herbal products, and any allergies, illnesses and past operations. Say if you smoke or vape. Some of these change the risk, or the date."
+      },
+      {
+        "h2": "Say what bothers you"
+      },
+      {
+        "p": "Describe it in your own words, not as the name of an operation. The surgeon may know a simpler way to help. Photos of yourself from earlier years are more useful than photos of someone else."
+      },
+      {
+        "h2": "Ask plain questions"
+      },
+      {
+        "p": "Who will operate, and who will care for me afterwards? Where will it take place? What are the risks for someone like me? What does the price include, and what if I need more surgery?"
+      },
+      {
+        "h2": "Take your time"
+      },
+      {
+        "p": "Go home and think. You can come back with more questions. A good clinic will never offer a discount for deciding today."
+      }
+    ],
+    "image": "consultation",
+    "date": "27 December 2026"
+  }
+]

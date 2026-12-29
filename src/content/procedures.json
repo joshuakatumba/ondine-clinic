@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "blepharoplasty",
+    "name": "Eyelid surgery",
+    "short": "Removes loose skin from the upper lids, or puffiness below the eyes.",
+    "facts": [
+      [
+        "Surgery time",
+        "1 to 2 hours"
+      ],
+      [
+        "Anaesthesia",
+        "Local or general"
+      ],
+      [
+        "Hospital stay",
+        "Home the same day"
+      ],
+      [
+        "Back to work",
+        "1 to 2 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if your upper lids feel heavy, rest on your lashes or narrow your view, or if bags under your eyes do not go away with rest. It does not lift the brows or remove fine lines at the corners."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "For the upper lids, the surgeon removes a measured strip of skin through a cut hidden in the natural fold. For the lower lids, she moves or removes the fat that causes the bulge, often from inside the lid so there is no visible scar."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "Swelling and bruising are strongest in the first three days. Cold compresses and sleeping with your head raised both help. Stitches usually come out within a week. Do not wear contact lenses or eye make-up until your surgeon agrees."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Common problems are temporary: dry or watery eyes, blurred vision and uneven swelling. Less often, the lids do not close fully, the sides differ, or more surgery is needed. Loss of vision is very rare. Get help at once if you have severe pain or your sight changes."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "breast-reduction",
+    "name": "Breast reduction",
+    "short": "Makes the breasts smaller and lighter, to ease strain on the neck and back.",
+    "facts": [
+      [
+        "Surgery time",
+        "2 to 4 hours"
+      ],
+      [
+        "Anaesthesia",
+        "General"
+      ],
+      [
+        "Hospital stay",
+        "Same day or one night"
+      ],
+      [
+        "Back to work",
+        "2 to 3 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if the weight of your breasts causes neck or back pain, grooves from bra straps or rashes under the fold, or stops you exercising. If you plan to have children, talk about timing first, because pregnancy changes the breasts again."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "The surgeon removes tissue and skin, lifts the breast and moves the nipple to suit the new shape. Scars run around the nipple and down to the fold, and often along the fold."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "You wear a support bra day and night for several weeks. Most women return to desk work after two to three weeks. Wait about six weeks before heavy lifting or sport. Scars fade over a year or more, but they do not disappear."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Risks include bleeding, infection, slow healing where the scars meet, uneven shape, and a change or loss of feeling in the nipples. Breastfeeding may be harder or impossible afterwards."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "breast-augmentation",
+    "name": "Breast augmentation",
+    "short": "Adds volume with an implant chosen to suit your frame.",
+    "facts": [
+      [
+        "Surgery time",
+        "1 to 2 hours"
+      ],
+      [
+        "Anaesthesia",
+        "General"
+      ],
+      [
+        "Hospital stay",
+        "Home the same day"
+      ],
+      [
+        "Back to work",
+        "1 to 2 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if you want fuller breasts, or have lost volume after pregnancy or weight loss. If your breasts have dropped, an implant alone may not be enough, and a lift may suit you better."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "Through a short cut, usually in the fold under the breast, the surgeon places the implant behind the breast tissue or partly behind the chest muscle. You agree on the size and shape together beforehand."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "Expect tightness and soreness for the first week. Wear a support bra and avoid lifting your arms high or carrying weight until you are told it is safe. The shape settles over several months."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Implants do not last for life, so plan for more surgery one day. They can leak, move or become hard as scar tissue tightens around them. A rare cancer of the immune system, BIA-ALCL, has been linked mainly to textured implants. Always tell staff about your implants before a mammogram."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "breast-lift-or-mastopexy",
+    "name": "Breast lift",
+    "short": "Raises and reshapes the breasts without making them larger.",
+    "facts": [
+      [
+        "Surgery time",
+        "2 to 3 hours"
+      ],
+      [
+        "Anaesthesia",
+        "General"
+      ],
+      [
+        "Hospital stay",
+        "Same day or one night"
+      ],
+      [
+        "Back to work",
+        "1 to 2 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if your breasts have dropped after pregnancy, breastfeeding or weight loss and you are happy with their size. If you want more volume as well, a lift can be combined with an implant."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "The surgeon removes loose skin, reshapes the breast and moves the nipple higher. The scars depend on how much lifting is needed."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "You wear a support bra for several weeks and avoid heavy lifting for about six. Swelling hides the final shape for the first few months."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Risks include bleeding, infection, slow healing, uneven shape and changed feeling in the nipples. The lift is long lasting but not permanent: gravity, pregnancy and weight changes still have an effect."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "abdominoplasty-tummy-tuck",
+    "name": "Tummy tuck",
+    "short": "Removes loose skin and repairs stretched muscle after pregnancy or weight loss.",
+    "facts": [
+      [
+        "Surgery time",
+        "2 to 4 hours"
+      ],
+      [
+        "Anaesthesia",
+        "General"
+      ],
+      [
+        "Hospital stay",
+        "One night or more"
+      ],
+      [
+        "Back to work",
+        "2 to 4 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if you have loose skin or separated muscles that exercise has not improved. It is best to be near your steady weight and to have finished having children. It is not a way to lose weight."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "The surgeon removes skin and fat below the navel, tightens the muscles and closes a long, low scar that underwear normally covers. The navel stays, with a scar around it."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "You will walk slightly bent at first, and you must get up early and often to prevent blood clots. Drains may stay in for some days. Avoid heavy lifting for at least six weeks. Arrange help at home if you have small children."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "This is major surgery. Risks include fluid under the skin, infection, slow healing, numbness, uneven scars, and blood clots in the legs or lungs. Smoking raises the risk sharply, so you will be asked to stop well before."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "liposuction",
+    "name": "Liposuction",
+    "short": "Removes stubborn fat from areas such as the waist, thighs or arms.",
+    "facts": [
+      [
+        "Surgery time",
+        "1 to 3 hours"
+      ],
+      [
+        "Anaesthesia",
+        "Local or general"
+      ],
+      [
+        "Hospital stay",
+        "Same day or one night"
+      ],
+      [
+        "Back to work",
+        "A few days to 2 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It works best on small areas that do not change with diet and exercise, in people near their steady weight with firm skin. It does not treat obesity, cellulite or loose skin."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "Through several tiny cuts, the surgeon numbs the area with fluid, loosens the fat and removes it with a thin tube."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "You wear a compression garment for several weeks to control swelling. Bruising can last two weeks. The result shows slowly, over three to six months."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Risks include lumps or dents, numbness, fluid under the skin, infection and blood clots. Serious problems are rare, and more likely when large amounts are removed at once. Fat can return elsewhere if you gain weight."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "fat-transfer",
+    "name": "Fat transfer",
+    "short": "Moves your own fat to add soft volume to the face, breast or body.",
+    "facts": [
+      [
+        "Surgery time",
+        "1 to 3 hours"
+      ],
+      [
+        "Anaesthesia",
+        "Local or general"
+      ],
+      [
+        "Hospital stay",
+        "Home the same day"
+      ],
+      [
+        "Back to work",
+        "1 to 2 weeks"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if you want a modest increase in volume without an implant, or want to smooth a dent. You need enough fat elsewhere to move."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "The surgeon collects fat by gentle liposuction, prepares it, and places it in small amounts where it is needed."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "Both areas are swollen and bruised at first. Part of the fat is absorbed in the first months, so a second session is sometimes needed."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "Risks include uneven volume, lumps, oil cysts and infection. Fat entering a blood vessel is rare but serious. After fat transfer to the breast, tell staff before a mammogram."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  },
+  {
+    "slug": "scar-excision-or-revision",
+    "name": "Scar revision",
+    "short": "Makes a scar flatter, narrower or easier to hide.",
+    "facts": [
+      [
+        "Surgery time",
+        "30 minutes to 2 hours"
+      ],
+      [
+        "Anaesthesia",
+        "Usually local"
+      ],
+      [
+        "Hospital stay",
+        "Home the same day"
+      ],
+      [
+        "Back to work",
+        "A few days"
+      ]
+    ],
+    "body": [
+      {
+        "h2": "Is it right for you?"
+      },
+      {
+        "p": "It may help if a scar is wide, raised, tight or limits movement. New scars often improve by themselves, so your surgeon may ask you to wait a year or more."
+      },
+      {
+        "h2": "The operation"
+      },
+      {
+        "p": "The surgeon removes or repositions the scar and closes the skin again with fine stitches. Some scars do better with injections, silicone or laser, with or without surgery."
+      },
+      {
+        "h2": "Recovery"
+      },
+      {
+        "p": "Keep the area clean and out of the sun. The new scar will look red before it fades, which can take twelve to eighteen months."
+      },
+      {
+        "h2": "Risks"
+      },
+      {
+        "p": "No operation removes a scar completely. The new one may widen or thicken again, especially if you tend to form keloids. Tell your surgeon if that has happened to you before."
+      },
+      {
+        "h2": "Before you decide"
+      },
+      {
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+      }
+    ]
+  }
+]

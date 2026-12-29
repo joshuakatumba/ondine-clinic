@@ -1,0 +1,40 @@
+{
+  "slug": "privacy-policy",
+  "title": "Privacy policy",
+  "short": "What we do with the details you send us.",
+  "body": [
+    {
+      "p": "This page explains what Ondine Clinic does with the details you send through this website."
+    },
+    {
+      "h2": "What we collect"
+    },
+    {
+      "p": "This is a sample website, so the form does not send or save anything. On a real clinic site it would collect your name, phone number, email if you give it, the procedure you are interested in and your message. There are no advertising trackers."
+    },
+    {
+      "h2": "Why we use it"
+    },
+    {
+      "p": "We use your details only to answer your request and arrange a visit. We do not sell them or share them for marketing."
+    },
+    {
+      "h2": "How long we keep it"
+    },
+    {
+      "p": "Requests are deleted from the website after 180 days. If you become a patient, your medical record is kept separately, for as long as the law requires."
+    },
+    {
+      "h2": "WhatsApp"
+    },
+    {
+      "p": "If you choose WhatsApp, your messages also pass through that service under its own terms. Please do not send photos or medical details there unless we ask you to."
+    },
+    {
+      "h2": "Your choices"
+    },
+    {
+      "p": "You can ask to see, correct or delete your details at any time. Use the contact page."
+    }
+  ]
+}
