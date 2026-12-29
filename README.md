@@ -21,6 +21,6 @@ npm run dev
 | Procedures | `src/content/procedures.json` |
 | Advice articles | `src/content/articles.json` |
 | Colours and sizes | top of `src/styles.css` |
-| Photos | `public/img` |
+| Photos | `public/img`, and the list in `src/lib.js` |
 
 Vercel builds and publishes every push to `main`.

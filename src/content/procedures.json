@@ -50,9 +50,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "eyelid"
   },
   {
     "slug": "breast-reduction",
@@ -105,9 +106,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "reduction"
   },
   {
     "slug": "breast-augmentation",
@@ -160,9 +162,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "augmentation"
   },
   {
     "slug": "breast-lift-or-mastopexy",
@@ -215,9 +218,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "lift"
   },
   {
     "slug": "abdominoplasty-tummy-tuck",
@@ -270,9 +274,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "tummy"
   },
   {
     "slug": "liposuction",
@@ -325,9 +330,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "lipo"
   },
   {
     "slug": "fat-transfer",
@@ -380,9 +386,10 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "fat"
   },
   {
     "slug": "scar-excision-or-revision",
@@ -435,8 +442,9 @@
         "h2": "Before you decide"
       },
       {
-        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you, and what happens if you need a second operation."
+        "p": "At your consultation, ask how often your surgeon performs this operation, what result is realistic for you and what happens if you need a second operation."
       }
-    ]
+    ],
+    "image": "scar"
   }
 ]

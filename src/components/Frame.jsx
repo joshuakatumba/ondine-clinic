@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
-import { LINKS } from '../content/site';
+import { LINKS, procedures } from '../content/site';
 import { ContactDetails } from './Booking';
 
 const root = document.documentElement;
-const Links = (props) => <nav {...props}>{LINKS.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}</nav>;
+const Links = (props) => <nav {...props}>{LINKS.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}</nav>;
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -52,9 +52,10 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="foot">
-        <p className="brand">Ondine Clinic</p>
-        <ContactDetails />
-        <Links className="links" aria-label="Footer" />
+        <div className="foot-name"><p className="brand"><Link to="/">Ondine Clinic</Link></p><p>Plastic surgery for women, by women.</p></div>
+        <div className="foot-pages"><h2>Pages</h2><Links className="ck-links" aria-label="Footer" /></div>
+        <div className="foot-services"><h2>Procedures</h2><ul className="ck-links">{procedures.map((p) => <li key={p.slug}><Link to={`/${p.slug}`}>{p.name}</Link></li>)}</ul></div>
+        <div className="foot-contact"><h2>Contact</h2><ContactDetails /></div>
       </div>
       <div className="ck-note"><p>Ondine Clinic is a concept clinic, designed and built by Joshua Katumba.</p><p><Link to="/privacy-policy">Privacy policy</Link></p></div>
     </footer>

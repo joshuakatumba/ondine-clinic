@@ -2,7 +2,7 @@
   {
     "slug": "first-week-after-surgery",
     "title": "What to expect in the first week after surgery",
-    "short": "What is normal, what helps, and when to call us.",
+    "short": "What is normal, what helps and when to call us.",
     "body": [
       {
         "p": "Every operation is different, so follow the instructions you were given. This is what many patients notice."
@@ -17,7 +17,7 @@
         "h2": "Days four to seven"
       },
       {
-        "p": "You have more energy, and it is tempting to do too much. Keep your dressings dry, wear any support garment as told and leave lifting to others."
+        "p": "You have more energy, so it is tempting to do too much. Keep your dressings dry, wear any support garment as told and leave lifting to others."
       },
       {
         "h2": "When to call"
@@ -27,12 +27,12 @@
       }
     ],
     "image": "recovery",
-    "date": "27 December 2026"
+    "alt": "A woman resting on a sofa at home with a cup beside her"
   },
   {
     "slug": "how-to-prepare-for-your-consultation",
     "title": "How to prepare for your consultation",
-    "short": "What to bring, what to ask, and why you do not need to decide on the day.",
+    "short": "What to bring, what to ask and why you do not need to decide on the day.",
     "body": [
       {
         "p": "A consultation is for finding out, not for agreeing to surgery. These few things make the time more useful."
@@ -63,6 +63,6 @@
       }
     ],
     "image": "consultation",
-    "date": "27 December 2026"
+    "alt": "Two women talking during a consultation, one taking notes"
   }
 ]
